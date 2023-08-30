@@ -1,1 +1,6 @@
-test
+🌐 Portfolio: [Explore my portfolio](https://www.praful.cloud/)
+🔗 LinkedIn: [Connect on LinkedIn](https://linkedin.com/in/prafulpatel16)
+🛠️ GitHub: [Explore my projects](https://github.com/prafulpatel16/prafulpatel16)
+🎥 YouTube: [Watch my videos](https://www.youtube.com/@prafulpatel16)
+📝 Medium: [Read my articles](https://medium.com/@prafulpatel16)
+🌐 Dev.to: [Check out my posts](https://dev.to/prafulpatel16)
