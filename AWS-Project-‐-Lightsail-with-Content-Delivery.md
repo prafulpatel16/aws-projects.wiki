@@ -83,6 +83,44 @@ media file
 ![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/9a2a1606-2497-43c9-b09f-45c1410bd4ce)
 
 
+-------------------------------------------
+
+Connecting WordPress to Amazon Lightsail Bucket
+In this guide, we'll walk you through the process of connecting a WordPress instance to an Amazon Lightsail bucket to offload media files and static content.
+
+Step 1: Create an S3 Bucket
+Log in to your AWS Management Console.
+Navigate to the S3 service.
+Click "Create bucket" and provide a unique bucket name.
+Configure bucket permissions to restrict public access and enable CORS.
+Step 2: Install and Configure WordPress
+Set up a WordPress instance on Amazon Lightsail.
+Access your WordPress admin dashboard.
+Step 3: Install the AWS S3 and CloudFront Plugin
+Install the "Amazon S3 and CloudFront" plugin from the WordPress plugin repository.
+Activate the plugin and navigate to its settings.
+Step 4: Configure the Plugin
+In the plugin settings, enter your AWS access key, secret key, and the S3 bucket name you created earlier.
+Choose your desired region for the bucket.
+Configure optional settings such as CloudFront integration.
+Step 5: Offload Media to S3
+Enable the option to offload media to S3 in the plugin settings.
+You can choose to offload existing media files to the bucket.
+Step 6: Update URLs
+Use a search and replace plugin to update URLs in your posts and pages.
+Replace the URLs pointing to "wp-content/uploads" with the S3 bucket URL.
+Step 7: Secure Access
+Configure S3 bucket policies and IAM roles to control access to the media files.
+Ensure that only authorized users and services have access.
+Step 8: Update Lightsail Security Group
+Modify the Lightsail instance's security group to allow outbound traffic to S3 bucket endpoints.
+Step 9: Test and Monitor
+Upload new media files and verify they are offloaded to the S3 bucket.
+Test your website to ensure content is loading from S3.
+Monitor performance to confirm improvements.
+Step 10: (Optional) Set Up CloudFront
+If desired, set up an Amazon CloudFront distribution for further content delivery optimization.
+Configure CloudFront to use the S3 bucket as the origin.
 
 
 
