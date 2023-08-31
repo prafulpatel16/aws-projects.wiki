@@ -85,44 +85,54 @@ media file
 
 -------------------------------------------
 
-Connecting WordPress to Amazon Lightsail Bucket
-In this guide, we'll walk you through the process of connecting a WordPress instance to an Amazon Lightsail bucket to offload media files and static content.
+# Connecting WordPress to Amazon Lightsail Bucket
+Introduction
+This guide walks you through the process of connecting a WordPress instance to an Amazon Lightsail bucket for efficient media offloading and content delivery.
 
-Step 1: Create an S3 Bucket
-Log in to your AWS Management Console.
-Navigate to the S3 service.
-Click "Create bucket" and provide a unique bucket name.
-Configure bucket permissions to restrict public access and enable CORS.
-Step 2: Install and Configure WordPress
-Set up a WordPress instance on Amazon Lightsail.
-Access your WordPress admin dashboard.
-Step 3: Install the AWS S3 and CloudFront Plugin
-Install the "Amazon S3 and CloudFront" plugin from the WordPress plugin repository.
-Activate the plugin and navigate to its settings.
-Step 4: Configure the Plugin
-In the plugin settings, enter your AWS access key, secret key, and the S3 bucket name you created earlier.
-Choose your desired region for the bucket.
-Configure optional settings such as CloudFront integration.
+Step 1: Complete the prerequisites
+Complete the following prerequisites if you haven't already:
+Create a WordPress instance in Lightsail. 
+Create a bucket in the Lightsail object storage service. 
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/32a111c8-e169-4f80-870f-4bb18aa44d0c)
+
+Step 2: Modify your bucket permissions
+
+Sign in to the [Lightsail console](https://lightsail.aws.amazon.com/).
+On the Lightsail home page, choose the Storage tab.
+Choose the name of the bucket that you want to use with your WordPress website.
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/c2cde1fb-58e7-4fdf-a319-5124ef50470d)
+
+Step 3: Attach the storage bucket to the wordpress instance
+
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/e08c9fbe-4272-44ba-bdbf-d5ac562fb264)
+
 Step 5: Offload Media to S3
 Enable the option to offload media to S3 in the plugin settings.
 You can choose to offload existing media files to the bucket.
-Step 6: Update URLs
-Use a search and replace plugin to update URLs in your posts and pages.
-Replace the URLs pointing to "wp-content/uploads" with the S3 bucket URL.
-Step 7: Secure Access
-Configure S3 bucket policies and IAM roles to control access to the media files.
-Ensure that only authorized users and services have access.
-Step 8: Update Lightsail Security Group
-Modify the Lightsail instance's security group to allow outbound traffic to S3 bucket endpoints.
-Step 9: Test and Monitor
-Upload new media files and verify they are offloaded to the S3 bucket.
-Test your website to ensure content is loading from S3.
-Monitor performance to confirm improvements.
-Step 10: (Optional) Set Up CloudFront
-If desired, set up an Amazon CloudFront distribution for further content delivery optimization.
-Configure CloudFront to use the S3 bucket as the origin.
 
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/bf46b36d-6442-4da7-87fe-64f3cf1c915b)
 
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/20e838e6-34c1-40f7-b114-2974a5a1ee76)
+
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/c26ac96e-dd7c-4446-96e6-f5576579a1a6)
+
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/0d901b06-b8a7-4242-8e25-a1c61ee1184b)
+
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/0e07978c-1bf2-41b4-957b-ed519e52845e)
+
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/a65f086b-4495-4c2b-8ecf-f19829208340)
+
+Step 6: Test and Monitor
+Upload new media files and verify they are offloaded to the Lightsail bucket.
+Test your website to ensure content is loading from Lightsail storage bucket.
+
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/123b5a1e-b96f-4d40-ac18-33f89c772c33)
+
+Observe that the file URL is with the Lightsail storage bucket
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/7be4a5d8-9224-4162-be39-1c8addb31605)
+
+Verify on the Website that the image is loading from the Lightsail storgae bucket
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/66fbe3c4-d5c4-48d3-925a-277e70cf3ec1)
 
 
 
