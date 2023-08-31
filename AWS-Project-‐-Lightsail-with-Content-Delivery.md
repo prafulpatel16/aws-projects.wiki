@@ -135,12 +135,50 @@ Verify on the Website that the image is loading from the Lightsail storgae bucke
 ![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/66fbe3c4-d5c4-48d3-925a-277e70cf3ec1)
 
 
+# Using an Amazon Lightsail bucket with a Lightsail content delivery network distribution
+
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/70b4b487-1c70-4016-a758-974ae0ee7f8a)
+
+Contents
+
+### ## Step 1: Complete the prerequisites
+### ## Step 2: Modify your bucket permissions
+### ## Step 3: Create a distribution with a bucket as the origin
+### ## Step 4: Enable a custom subdomain for your distribution
+### ## Step 5: Install the WP Offload Media Lite plugin on your WordPress website
+### ## Step 6: Test the connection between your WordPress website and your Lightsail bucket and distribution
 
 
+Ref: https://lightsail.aws.amazon.com/ls/docs/en_us/articles/amazon-lightsail-using-distributions-with-buckets
 
+### ## Step 1: Complete the prerequisites
+Create and configure a WordPress instance in Lightsail, and get the password to sign in to the administration dashboard.
+Create a bucket in the Lightsail object storage service.
 
+### ## Step 2: Modify your bucket permissions
+Sign in to the [Lightsail console](https://lightsail.aws.amazon.com/).
+On the Lightsail home page, choose the Storage tab.
+Choose the name of the bucket that you want to use with your WordPress website.
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/c2cde1fb-58e7-4fdf-a319-5124ef50470d)
 
+### ## Step 3: Create a distribution with a bucket as the origin
+Choose Home on the top navigation menu of the Lightsail console.
+On the Lightsail home page, choose the Networking tab.
+Choose Create distribution.
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/dbeb7b38-8d08-4164-b85c-3f3f82924262)
 
+Select the Ligthsail Bucket as Origin
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/dc88db7a-db2c-4b38-83e7-9c76fc0fbc78)
+
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/fb01b2d4-f604-4386-8e6c-4af3610cde60)
+
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/dd963716-a2e3-47f4-9acf-43bb1b72aef9)
+
+### ## Step 4: Enable a custom subdomain for your distribution
+
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/705403b8-1760-476a-b1f1-a88d8f61e439)
+
+![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/588f471e-3b87-458f-9552-c2f2149b729d)
 
 
 
