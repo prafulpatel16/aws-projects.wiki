@@ -57,7 +57,7 @@ Create Distribution
 
 ![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/6d06eed3-448f-42ba-9a9e-fcd78ba35a9d)
 
-Choose Origin as Wordpress
+## Choose Wordpress as Origin
 ![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/d35f705f-c03f-42ac-90a5-aa8f91af4aee)
 
 
