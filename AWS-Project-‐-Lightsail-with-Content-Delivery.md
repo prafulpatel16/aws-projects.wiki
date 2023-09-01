@@ -181,6 +181,10 @@ Select the Ligthsail Bucket as Origin
 ![image](https://github.com/prafulpatel16/aws-projects/assets/85041307/588f471e-3b87-458f-9552-c2f2149b729d)
 
 
+Verify the images uploaded from Media are stored into Lightsail storage bucket
+
+
+
 
 
 
